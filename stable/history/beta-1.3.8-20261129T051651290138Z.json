@@ -1,0 +1,21 @@
+{
+  "channel": "beta",
+  "critical": false,
+  "flavor": "stable",
+  "notes": [
+    "Updates no longer get stuck when Wrenscan is open or minimized: it now closes itself for the update and reopens afterwards. It never interrupts a scan; if one is running, the update is left for later.",
+    "For IT: a silent install over a running copy now works instead of stopping with \"Wrenscan is running\"."
+  ],
+  "platforms": {
+    "windows": {
+      "sha256": "77d38739b570c3c349fccf40be4cb1a8f62c27afd9a53bb826f88609a615baed",
+      "size": 13843976,
+      "url": "files/Wrenscan-Setup-1.3.8.exe"
+    }
+  },
+  "product": "wrenscan",
+  "released": "2026-11-29T05:16:51+00:00",
+  "rollout": 100.0,
+  "version": "1.3.8",
+  "yanked": []
+}
