@@ -73,6 +73,21 @@ fetch('stable/stable.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : nul
   document.getElementById('soon').hidden = false;
 });
 </script>
+<!-- HeyCatch visit analytics (see the privacy page): same settings as wrenscan.com, see HEYCATCH in tools/build_www.py -->
+<script type="module">
+import { analytics } from 'https://www.wrenscan.com/vendor/heycatch-sdk-0.8.5.js';
+const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+analytics.init({
+  projectKey: 'hck_pk_XyLrp9EKGxVcMy699mvwB-0jCX9Uz6_h',
+  site: 'landing',
+  requestBatching: false,
+  collectIp: false,
+  respectDnt: true,
+  optOutCapturingByDefault: navigator.globalPrivacyControl === true,
+  ...(tz.indexOf('Europe/') === 0 ? { persistence: 'memory' } : { cookieExpirationDays: 90 }),
+  install: { framework: 'web', agent: 'claude-code' },
+});
+</script>
 <!-- Cloudflare Web Analytics: counts page views, sets no cookies (see the privacy page) -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1a9c2e21548d4f2fa8f3752619f458ed"}'></script>
 </main>
