@@ -1,0 +1,22 @@
+{
+  "channel": "beta",
+  "critical": false,
+  "flavor": "stable",
+  "notes": [
+    "If you share the dashboard with other computers on your network, it now protects itself against bots and password guessing: a device that sends too many requests is asked to wait, and repeated wrong passwords lock that account for up to 15 minutes wherever they come from.",
+    "New: two-step sign-in for dashboard accounts. Turn it on under Settings > Your account, and signing in also asks for a 6-digit code from an authenticator app on your phone.",
+    "Wrenscan on your own computer works exactly as before; nothing there is slowed down."
+  ],
+  "platforms": {
+    "windows": {
+      "sha256": "202410781de0ed15f9e1f98b07367d08c9ea65da19fcbc4a78bfc15a9ce531c4",
+      "size": 13859664,
+      "url": "files/Wrenscan-Setup-1.3.9.exe"
+    }
+  },
+  "product": "wrenscan",
+  "released": "2026-12-12T06:41:25+00:00",
+  "rollout": 100.0,
+  "version": "1.3.9",
+  "yanked": []
+}

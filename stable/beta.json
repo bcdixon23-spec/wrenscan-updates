@@ -3,19 +3,20 @@
   "critical": false,
   "flavor": "stable",
   "notes": [
-    "Updates no longer get stuck when Wrenscan is open or minimized: it now closes itself for the update and reopens afterwards. It never interrupts a scan; if one is running, the update is left for later.",
-    "For IT: a silent install over a running copy now works instead of stopping with \"Wrenscan is running\"."
+    "If you share the dashboard with other computers on your network, it now protects itself against bots and password guessing: a device that sends too many requests is asked to wait, and repeated wrong passwords lock that account for up to 15 minutes wherever they come from.",
+    "New: two-step sign-in for dashboard accounts. Turn it on under Settings > Your account, and signing in also asks for a 6-digit code from an authenticator app on your phone.",
+    "Wrenscan on your own computer works exactly as before; nothing there is slowed down."
   ],
   "platforms": {
     "windows": {
-      "sha256": "77d38739b570c3c349fccf40be4cb1a8f62c27afd9a53bb826f88609a615baed",
-      "size": 13843976,
-      "url": "files/Wrenscan-Setup-1.3.8.exe"
+      "sha256": "202410781de0ed15f9e1f98b07367d08c9ea65da19fcbc4a78bfc15a9ce531c4",
+      "size": 13859664,
+      "url": "files/Wrenscan-Setup-1.3.9.exe"
     }
   },
   "product": "wrenscan",
-  "released": "2026-11-29T05:16:51+00:00",
+  "released": "2026-12-12T06:41:25+00:00",
   "rollout": 100.0,
-  "version": "1.3.8",
+  "version": "1.3.9",
   "yanked": []
 }
