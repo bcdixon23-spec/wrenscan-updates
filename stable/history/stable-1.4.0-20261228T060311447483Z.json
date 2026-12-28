@@ -1,0 +1,40 @@
+{
+  "channel": "stable",
+  "critical": false,
+  "fallback": {
+    "critical": false,
+    "notes": [
+      "If you share the dashboard with other computers on your network, it now protects itself against bots and password guessing: a device that sends too many requests is asked to wait, and repeated wrong passwords lock that account for up to 15 minutes wherever they come from.",
+      "New: two-step sign-in for dashboard accounts. Turn it on under Settings > Your account, and signing in also asks for a 6-digit code from an authenticator app on your phone.",
+      "Wrenscan on your own computer works exactly as before; nothing there is slowed down."
+    ],
+    "platforms": {
+      "windows": {
+        "sha256": "202410781de0ed15f9e1f98b07367d08c9ea65da19fcbc4a78bfc15a9ce531c4",
+        "size": 13859664,
+        "url": "files/Wrenscan-Setup-1.3.9.exe"
+      }
+    },
+    "released": "2026-12-12T06:44:07+00:00",
+    "version": "1.3.9"
+  },
+  "flavor": "stable",
+  "notes": [
+    "Home Plus now includes checks of your other Windows PCs and separate dashboard sign-ins, with two-step codes. They used to need a Business plan.",
+    "Every plan, including Free, can now mark a problem as accepted, with a reason and an end date.",
+    "New in Home Plus and Business: the scam-site blocker. Point your router or phone at this computer and it stops known scam, phishing and malware sites, and shows which device was stopped.",
+    "A fault at our licence provider can no longer switch off a paid plan."
+  ],
+  "platforms": {
+    "windows": {
+      "sha256": "56afad1d7640e3c9e3672c7d640a14f77573ced409417d847118d5143ca5af58",
+      "size": 13908888,
+      "url": "files/Wrenscan-Setup-1.4.0.exe"
+    }
+  },
+  "product": "wrenscan",
+  "released": "2026-12-28T06:03:11+00:00",
+  "rollout": 10.0,
+  "version": "1.4.0",
+  "yanked": []
+}
