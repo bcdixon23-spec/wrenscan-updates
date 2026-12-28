@@ -20,21 +20,22 @@
   },
   "flavor": "stable",
   "notes": [
-    "Home Plus now includes checks of your other Windows PCs and separate dashboard sign-ins, with two-step codes. They used to need a Business plan.",
-    "Every plan, including Free, can now mark a problem as accepted, with a reason and an end date.",
-    "New in Home Plus and Business: the scam-site blocker. Point your router or phone at this computer and it stops known scam, phishing and malware sites, and shows which device was stopped.",
-    "A fault at our licence provider can no longer switch off a paid plan."
+    "A cleaner, more modern app: a menu down the side with a tab for each job, instead of one long page.",
+    "New Overview tab: your latest grade, what to fix first, your trend, and whether scheduled scans and the scam-site blocker are on.",
+    "New Updates tab: check for updates, install them with one button, and read what changed in every version.",
+    "New Help and support tab, with a button that starts an email to our support team.",
+    "Higher limits: Free now has 20 scans a month (was 15). Business 50 checks up to 60 devices per scan (was 50) and Business 250 up to 300 (was 250)."
   ],
   "platforms": {
     "windows": {
-      "sha256": "56afad1d7640e3c9e3672c7d640a14f77573ced409417d847118d5143ca5af58",
-      "size": 13908888,
-      "url": "files/Wrenscan-Setup-1.4.0.exe"
+      "sha256": "bac2a208b7b1db0dec0692193736c85ce1de34010c512f94018107063b426917",
+      "size": 13922752,
+      "url": "files/Wrenscan-Setup-1.5.0.exe"
     }
   },
   "product": "wrenscan",
-  "released": "2026-12-28T06:03:11+00:00",
+  "released": "2026-12-28T16:03:07+00:00",
   "rollout": 10.0,
-  "version": "1.4.0",
+  "version": "1.5.0",
   "yanked": []
 }
