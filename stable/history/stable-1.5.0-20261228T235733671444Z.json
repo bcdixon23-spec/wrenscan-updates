@@ -1,0 +1,41 @@
+{
+  "channel": "stable",
+  "critical": false,
+  "fallback": {
+    "critical": false,
+    "notes": [
+      "If you share the dashboard with other computers on your network, it now protects itself against bots and password guessing: a device that sends too many requests is asked to wait, and repeated wrong passwords lock that account for up to 15 minutes wherever they come from.",
+      "New: two-step sign-in for dashboard accounts. Turn it on under Settings > Your account, and signing in also asks for a 6-digit code from an authenticator app on your phone.",
+      "Wrenscan on your own computer works exactly as before; nothing there is slowed down."
+    ],
+    "platforms": {
+      "windows": {
+        "sha256": "202410781de0ed15f9e1f98b07367d08c9ea65da19fcbc4a78bfc15a9ce531c4",
+        "size": 13859664,
+        "url": "files/Wrenscan-Setup-1.3.9.exe"
+      }
+    },
+    "released": "2026-12-12T06:44:07+00:00",
+    "version": "1.3.9"
+  },
+  "flavor": "stable",
+  "notes": [
+    "A cleaner, more modern app: a menu down the side with a tab for each job, instead of one long page.",
+    "New Overview tab: your latest grade, what to fix first, your trend, and whether scheduled scans and the scam-site blocker are on.",
+    "New Updates tab: check for updates, install them with one button, and read what changed in every version.",
+    "New Help and support tab, with a button that starts an email to our support team.",
+    "Higher limits: Free now has 20 scans a month (was 15). Business 50 checks up to 60 devices per scan (was 50) and Business 250 up to 300 (was 250)."
+  ],
+  "platforms": {
+    "windows": {
+      "sha256": "bac2a208b7b1db0dec0692193736c85ce1de34010c512f94018107063b426917",
+      "size": 13922752,
+      "url": "files/Wrenscan-Setup-1.5.0.exe"
+    }
+  },
+  "product": "wrenscan",
+  "released": "2026-12-28T16:03:07+00:00",
+  "rollout": 100.0,
+  "version": "1.5.0",
+  "yanked": []
+}
