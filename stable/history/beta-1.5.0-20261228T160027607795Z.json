@@ -1,0 +1,24 @@
+{
+  "channel": "beta",
+  "critical": false,
+  "flavor": "stable",
+  "notes": [
+    "A cleaner, more modern app: a menu down the side with a tab for each job, instead of one long page.",
+    "New Overview tab: your latest grade, what to fix first, your trend, and whether scheduled scans and the scam-site blocker are on.",
+    "New Updates tab: check for updates, install them with one button, and read what changed in every version.",
+    "New Help and support tab, with a button that starts an email to our support team.",
+    "Higher limits: Free now has 20 scans a month (was 15). Business 50 checks up to 60 devices per scan (was 50) and Business 250 up to 300 (was 250)."
+  ],
+  "platforms": {
+    "windows": {
+      "sha256": "bac2a208b7b1db0dec0692193736c85ce1de34010c512f94018107063b426917",
+      "size": 13922752,
+      "url": "files/Wrenscan-Setup-1.5.0.exe"
+    }
+  },
+  "product": "wrenscan",
+  "released": "2026-12-28T16:00:27+00:00",
+  "rollout": 100.0,
+  "version": "1.5.0",
+  "yanked": []
+}
