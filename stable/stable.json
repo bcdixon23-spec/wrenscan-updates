@@ -39,7 +39,7 @@
   },
   "product": "wrenscan",
   "released": "2026-12-31T01:33:55+00:00",
-  "rollout": 10.0,
+  "rollout": 0.0,
   "version": "1.6.0",
   "yanked": []
 }
