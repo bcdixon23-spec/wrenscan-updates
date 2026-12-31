@@ -4,38 +4,42 @@
   "fallback": {
     "critical": false,
     "notes": [
-      "If you share the dashboard with other computers on your network, it now protects itself against bots and password guessing: a device that sends too many requests is asked to wait, and repeated wrong passwords lock that account for up to 15 minutes wherever they come from.",
-      "New: two-step sign-in for dashboard accounts. Turn it on under Settings > Your account, and signing in also asks for a 6-digit code from an authenticator app on your phone.",
-      "Wrenscan on your own computer works exactly as before; nothing there is slowed down."
+      "A cleaner, more modern app: a menu down the side with a tab for each job, instead of one long page.",
+      "New Overview tab: your latest grade, what to fix first, your trend, and whether scheduled scans and the scam-site blocker are on.",
+      "New Updates tab: check for updates, install them with one button, and read what changed in every version.",
+      "New Help and support tab, with a button that starts an email to our support team.",
+      "Higher limits: Free now has 20 scans a month (was 15). Business 50 checks up to 60 devices per scan (was 50) and Business 250 up to 300 (was 250)."
     ],
     "platforms": {
       "windows": {
-        "sha256": "202410781de0ed15f9e1f98b07367d08c9ea65da19fcbc4a78bfc15a9ce531c4",
-        "size": 13859664,
-        "url": "files/Wrenscan-Setup-1.3.9.exe"
+        "sha256": "bac2a208b7b1db0dec0692193736c85ce1de34010c512f94018107063b426917",
+        "size": 13922752,
+        "url": "files/Wrenscan-Setup-1.5.0.exe"
       }
     },
-    "released": "2026-12-12T06:44:07+00:00",
-    "version": "1.3.9"
+    "released": "2026-12-28T16:03:07+00:00",
+    "version": "1.5.0"
   },
   "flavor": "stable",
   "notes": [
-    "A cleaner, more modern app: a menu down the side with a tab for each job, instead of one long page.",
-    "New Overview tab: your latest grade, what to fix first, your trend, and whether scheduled scans and the scam-site blocker are on.",
-    "New Updates tab: check for updates, install them with one button, and read what changed in every version.",
-    "New Help and support tab, with a button that starts an email to our support team.",
-    "Higher limits: Free now has 20 scans a month (was 15). Business 50 checks up to 60 devices per scan (was 50) and Business 250 up to 300 (was 250)."
+    "New live dashboard: every device on your network in one list, with its health, name and IP address, least healthy first. No scans to start: turn it on once and it stays up to date while Wrenscan is open.",
+    "Click a device's name to see its MAC address, operating system, open ports, and how to fix each problem.",
+    "Filter the list by health, online or offline, or kind of device, and search it by name or IP address.",
+    "Free has no monthly scan limit any more: up to 15 devices, each checked once a day by itself, and you can check any one of them again whenever you like. Home Plus and Business check every device in your plan each hour while the dashboard is open.",
+    "Home Plus and Business also see what changed in the last 24 hours, and can mark new devices as \"This is mine\".",
+    "Scans of other networks, single addresses and email domains are now under Custom scan. Your reports, schedules, alerts and settings are unchanged.",
+    "The scam-site blocker has been retired. If you had it on, it keeps running so no device loses its internet, and the app shows how to set your devices back and turn it off."
   ],
   "platforms": {
     "windows": {
-      "sha256": "bac2a208b7b1db0dec0692193736c85ce1de34010c512f94018107063b426917",
-      "size": 13922752,
-      "url": "files/Wrenscan-Setup-1.5.0.exe"
+      "sha256": "4c1082b141dab5f8d32a7a867455d2f3862298fcc1c9b499f297131be9a399cb",
+      "size": 13936808,
+      "url": "files/Wrenscan-Setup-1.6.0.exe"
     }
   },
   "product": "wrenscan",
-  "released": "2026-12-28T16:03:07+00:00",
-  "rollout": 100.0,
-  "version": "1.5.0",
+  "released": "2026-12-31T01:33:55+00:00",
+  "rollout": 10.0,
+  "version": "1.6.0",
   "yanked": []
 }
