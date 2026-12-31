@@ -1,0 +1,28 @@
+{
+  "channel": "beta",
+  "critical": false,
+  "flavor": "stable",
+  "notes": [
+    "New live dashboard: every device on your network in one list, with its health, name and IP address, least healthy first. No scans to start: turn it on once and it stays up to date while Wrenscan is open.",
+    "Click a device's name to see its MAC address, operating system, open ports, and how to fix each problem.",
+    "Filter the list by health, online or offline, or kind of device, and search it by name or IP address.",
+    "Free has no monthly scan limit any more: up to 15 devices, each checked once a day by itself, and you can check any one of them again whenever you like. Home Plus and Business check every device in your plan each hour while the dashboard is open.",
+    "Home Plus and Business also see what changed in the last 24 hours, and can mark new devices as \"This is mine\".",
+    "Scans of other networks, single addresses and email domains are now under Custom scan. Your reports, schedules, alerts and settings are unchanged.",
+    "Home Plus and Business: the scam-site blocker can now stop pop-up ads too, on every device you point at it. Tick \"Also stop pop-up ads\" to turn it on. It refuses the ad networks that open most pop-ups; one that a website serves from its own address can still appear.",
+    "If a pop-up was stopped by mistake, \"Not a pop-up\" lets it through. Pop-ups have a list of their own and never raise an alert, so they can't hide a scam site.",
+    "If you installed 1.6.0, the scam-site blocker it took away is back on Home Plus and Business. It isn't part of Free: if it was already on there, it keeps running so no device loses its internet, and the app shows how to set your devices back."
+  ],
+  "platforms": {
+    "windows": {
+      "sha256": "96d1ae94ed961f0fc1f02f2a5d86beba3a2a1bbb242845b150a4287277c423c9",
+      "size": 13958240,
+      "url": "files/Wrenscan-Setup-1.6.1.exe"
+    }
+  },
+  "product": "wrenscan",
+  "released": "2026-12-31T02:11:46+00:00",
+  "rollout": 100.0,
+  "version": "1.6.1",
+  "yanked": []
+}
